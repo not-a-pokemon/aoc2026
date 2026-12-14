@@ -150,8 +150,6 @@
                 (setf (aref r i j) y)))
     r))
 
-(require :sb-sprof)
-
 (with-open-file (input "input10.txt")
   (loop :with a
         :for s := (read-line input nil)
